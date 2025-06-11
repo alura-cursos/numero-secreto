@@ -1,0 +1,57 @@
+[1mdiff --git a/.gitignore b/.gitignore[m
+[1mdeleted file mode 100644[m
+[1mindex cd78447..0000000[m
+[1m--- a/.gitignore[m
+[1m+++ /dev/null[m
+[36m@@ -1 +0,0 @@[m
+[31m-temp/[m
+\ No newline at end of file[m
+[1mdiff --git a/README.md b/README.md[m
+[1mdeleted file mode 100644[m
+[1mindex 46406f2..0000000[m
+[1m--- a/README.md[m
+[1m+++ /dev/null[m
+[36m@@ -1,16 +0,0 @@[m
+[31m-<h1>Jogo do número secreto</h1>[m
+[31m-[m
+[31m-<h2>🔖 Sobre</h2>[m
+[31m-<p>Projeto utilizado nos cursos de lógica de programação da Alura.</p>[m
+[31m-[m
+[31m-## 🚀 Tecnologias[m
+[31m-<div>[m
+[31m-  <img src="https://img.shields.io/badge/HTML-239120?style=for-the-badge&logo=html5&logoColor=white">[m
+[31m-  <img src="https://img.shields.io/badge/CSS-239120?&style=for-the-badge&logo=css3&logoColor=white">[m
+[31m-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">[m
+[31m-</div>[m
+[31m-[m
+[31m-# Time[m
+[31m-[m
+[31m-| [<img loading="lazy" src="https://avatars.githubusercontent.com/u/33001620?v=4" width=115><br><sub>Gabrielle Ribeiro</sub>](https://github.com/gabrielle-ribeiro) |  [<img loading="lazy" src="https://avatars.githubusercontent.com/u/522931?v=4" width=115><br><sub>Rodrigo Caneppele</sub>](https://github.com/rcaneppele) |[m
+[31m-| :---: | :---: |[m
+[1mdiff --git a/app.js b/app.js[m
+[1mindex 8f25fc8..0fcc058 100644[m
+[1m--- a/app.js[m
+[1m+++ b/app.js[m
+[36m@@ -1,5 +1,5 @@[m
+ let listaDeNumerosSorteados = [];[m
+[31m-let numeroLimite = 40;[m
+[32m+[m[32mlet numeroLimite = 10;[m
+ let numeroSecreto = gerarNumeroAleatorio();[m
+ let tentativas = 1;[m
+ [m
+[1mdiff --git a/index.html b/index.html[m
+[1mindex 7eb8bcc..40de2a7 100644[m
+[1m--- a/index.html[m
+[1m+++ b/index.html[m
+[36m@@ -19,9 +19,8 @@[m
+         <div class="container__conteudo">[m
+             <div class="container__informacoes">[m
+                 <div class="container__texto">[m
+[31m-                    <h1>Descubra o <span class="container__texto-azul">numero secreto</span></h1>[m
+[31m-[m
+[31m-                    <p class="texto__paragrafo">Escolha um número entre 1 a 40</p>[m
+[32m+[m[32m                    <h1>Adivinhe o <span class="container__texto-azul">numero secreto</span></h1>[m
+[32m+[m[32m                    <p class="texto__paragrafo">Escolha um número entre 1 a 10</p>[m
+                 </div>[m
+                 <input type="number" min="1" max="10" class="container__input">[m
+                 <div class="chute container__botoes">[m
